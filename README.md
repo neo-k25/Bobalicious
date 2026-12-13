@@ -6,7 +6,7 @@
 
 ## About
 
-Bobalicious is a cozy bubble tea café simulator made with Python and Pygame, with a pink Strawberry Milk theme. You design your own bubble tea by choosing the tea, milk, toppings, cup size, ice and sugar, and the cup on screen updates live as you build it. You can save your creations to your own menu, or switch to Cafe Orders mode and try to make customers' orders exactly right.
+Bobalicious is a bubble tea café simulator that I made with Python and Pygame. You design your own bubble tea by choosing the tea, milk, toppings, cup size, ice and sugar, and the cup on screen updates live as you build it. You can save your creations to your own menu, or switch to Cafe Orders mode and try to make customers' orders exactly right.
 
 This was my final project for CISC 121.
 
